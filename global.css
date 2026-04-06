@@ -199,6 +199,97 @@ html.platform-native.platform-macos{
 	--hljs-light-addition-bg:#f0fff4;
 	--hljs-light-deletion:#b31d28;
 	--hljs-light-deletion-bg:#ffeef0;
+
+  & input {
+    color-scheme:light;
+  }
+  
+   .hljs-doctag,
+   .hljs-keyword,
+   .hljs-meta .hljs-keyword,
+   .hljs-template-tag,
+   .hljs-template-variable,
+   .hljs-type,
+   .hljs-variable.language_ {
+    color: var(--hljs-light-keyword);
+  }
+
+  .hljs {
+    color:var(--hljs-light-text);
+	  background:transparent;
+  }
+
+  .hljs-title,
+  .hljs-title.class_,
+  .hljs-title.class_.inherited__,
+  .hljs-title.function_{
+	  color:var(--hljs-light-entity);
+  }
+  .hljs-attr,
+  .hljs-attribute,
+  .hljs-literal,
+  .hljs-meta,
+  .hljs-number,
+  .hljs-operator,
+  .hljs-variable,
+  .hljs-selector-attr,
+  .hljs-selector-class,
+  .hljs-selector-id{
+	  color:var(--hljs-light-constant);
+  }
+  .hljs-regexp,
+  .hljs-string,
+  .hljs-meta .hljs-string{
+	  color:var(--hljs-light-string);
+  }
+  .hljs-built_in,
+  .hljs-symbol{
+	  color:var(--hljs-light-variable);
+  }
+  .hljs-comment,
+  .hljs-code,
+  .hljs-formula{
+	  color:var(--hljs-light-comment);
+  }
+  .hljs-name,
+  .hljs-quote,
+  .hljs-selector-tag,
+  .hljs-selector-pseudo{
+	  color:var(--hljs-light-tag);
+  }
+  .hljs-subst,
+  .hljs-emphasis,
+  .hljs-strong{
+	  color:var(--hljs-light-text);
+  }
+  .hljs-section{
+	  color:var(--hljs-light-constant);
+	  font-weight:600;
+  }
+  .hljs-bullet{
+	  color:var(--hljs-light-list);
+  }
+  .hljs-bullet{
+	  color:var(--hljs-light-list);
+  }
+
+  .hljs-emphasis{
+	  font-style:italic;
+  }
+
+  .hljs-strong{
+  	font-weight:600;
+  }
+
+  .hljs-addition{
+    color:var(--hljs-light-addition);
+	  background-color:var(--hljs-light-addition-bg);
+  }
+
+  .hljs-deletion{
+	  color:var(--hljs-light-deletion);
+	  background-color:var(--hljs-light-deletion-bg);
+  }
 }
 
 html{
@@ -258,10 +349,6 @@ input{
 	color-scheme:dark;
 }
 
-.theme-light input{
-	color-scheme:light;
-}
-
 b,
 strong{
 	font-weight:600;
@@ -309,98 +396,6 @@ pre{
 pre code{
 	padding:0;
 	background-color:transparent;
-}
-
-.theme-light .hljs{
-	color:var(--hljs-light-text);
-	background:transparent;
-}
-
-.theme-light .hljs-doctag,
-.theme-light .hljs-keyword,
-.theme-light .hljs-meta .hljs-keyword,
-.theme-light .hljs-template-tag,
-.theme-light .hljs-template-variable,
-.theme-light .hljs-type,
-.theme-light .hljs-variable.language_{
-	color:var(--hljs-light-keyword);
-}
-
-.theme-light .hljs-title,
-.theme-light .hljs-title.class_,
-.theme-light .hljs-title.class_.inherited__,
-.theme-light .hljs-title.function_{
-	color:var(--hljs-light-entity);
-}
-
-.theme-light .hljs-attr,
-.theme-light .hljs-attribute,
-.theme-light .hljs-literal,
-.theme-light .hljs-meta,
-.theme-light .hljs-number,
-.theme-light .hljs-operator,
-.theme-light .hljs-variable,
-.theme-light .hljs-selector-attr,
-.theme-light .hljs-selector-class,
-.theme-light .hljs-selector-id{
-	color:var(--hljs-light-constant);
-}
-
-.theme-light .hljs-regexp,
-.theme-light .hljs-string,
-.theme-light .hljs-meta .hljs-string{
-	color:var(--hljs-light-string);
-}
-
-.theme-light .hljs-built_in,
-.theme-light .hljs-symbol{
-	color:var(--hljs-light-variable);
-}
-
-.theme-light .hljs-comment,
-.theme-light .hljs-code,
-.theme-light .hljs-formula{
-	color:var(--hljs-light-comment);
-}
-
-.theme-light .hljs-name,
-.theme-light .hljs-quote,
-.theme-light .hljs-selector-tag,
-.theme-light .hljs-selector-pseudo{
-	color:var(--hljs-light-tag);
-}
-
-.theme-light .hljs-subst,
-.theme-light .hljs-emphasis,
-.theme-light .hljs-strong{
-	color:var(--hljs-light-text);
-}
-
-.theme-light .hljs-section{
-	color:var(--hljs-light-constant);
-	font-weight:600;
-}
-
-.theme-light .hljs-bullet{
-	color:var(--hljs-light-list);
-}
-
-.theme-light .hljs-emphasis{
-	font-style:italic;
-}
-
-.theme-light .hljs-strong{
-	font-weight:600;
-}
-
-.theme-light .hljs-addition{
-	color:var(--hljs-light-addition);
-	background-color:var(--hljs-light-addition-bg);
-}
-
-.theme-light .hljs-deletion{
-	color:var(--hljs-light-deletion);
-	background-color:var(--hljs-light-deletion-bg);
 }
 
 blockquote{
